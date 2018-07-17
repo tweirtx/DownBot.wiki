@@ -1,0 +1,2 @@
+Welcome to the DownBot wiki!
+Along the side you can see a list of OSes that I've debugged issues on successfully. Click on your OS and version to see solutions that have already been posted. If you can't find your solution or OS, contact tweirtx#9400 on Discord.
